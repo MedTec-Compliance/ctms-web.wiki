@@ -8,9 +8,9 @@ Welcome to the **`ctms-web`** initialization guide. This section provides the co
 
 | Document | Description | Target Audience |
 |---|---|---|
-| **[02-overview-and-architecture.md](./02-overview-and-architecture.md)** | Technical breakdown of `ctms-web`, surface boundaries, and runtime architecture. | Frontend Engineers / Architects |
-| **[02-environment-bootstrap.md](./02-environment-bootstrap.md)** | Scripted setup, toolchain validation, and container runtime initialization. | Frontend Engineers / IT Leads |
-| **[03-environment-configuration.md](./03-environment-configuration.md)** | Configuration parameters, security flags, and backend endpoint targeting. | IT Leads / DevOps / Architects |
+| **In Draft** | Technical breakdown of `ctms-web`, surface boundaries, and runtime architecture. | Frontend Engineers / Architects |
+| **In Draft** | Scripted setup, toolchain validation, and container runtime initialization. | Frontend Engineers / IT Leads |
+| **In Draft** | Configuration parameters, security flags, and backend endpoint targeting. | IT Leads / DevOps / Architects |
 
 ---
 
